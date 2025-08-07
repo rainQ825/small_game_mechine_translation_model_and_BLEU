@@ -1,0 +1,5 @@
+# Small Game Machine Translation Model and BLEU
+
+This repository includes a translation evaluation task for game text.
+
+[Click to view the notebook on Google Colab](https://colab.research.google.com/drive/1F3A50w1PO1ccaLBrisys8CPrACFJQPRK?usp=sharing)
